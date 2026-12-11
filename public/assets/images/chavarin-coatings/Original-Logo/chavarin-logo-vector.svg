@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 224" width="568" height="224">
+  <rect width="568" height="224" fill="#181C20" />
+  <text
+    x="34"
+    y="176"
+    fill="#FFFFFF"
+    font-family="Georgia, Times New Roman, serif"
+    font-size="192"
+    font-weight="600"
+  >C</text>
+  <text
+    x="182"
+    y="94"
+    fill="#FFFFFF"
+    font-family="Georgia, Times New Roman, serif"
+    font-size="56"
+    font-weight="600"
+    letter-spacing="6"
+  >HAVARIN</text>
+  <line x1="184" y1="114" x2="532" y2="114" stroke="#C9AD79" stroke-width="3.5" />
+  <text
+    x="182"
+    y="174"
+    fill="#FFFFFF"
+    font-family="Georgia, Times New Roman, serif"
+    font-size="56"
+    font-weight="600"
+    letter-spacing="6"
+  >OATINGS</text>
+</svg>

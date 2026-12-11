@@ -1,0 +1,6 @@
+{
+  "name": "Chavarin Coatings — Luxury Architectural Surfaces",
+  "description": "Chavarin Coatings serving San Diego County. Premium microcement, Venetian plaster, epoxy floors, waterproofing, and concrete coatings for residential and commercial spaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
