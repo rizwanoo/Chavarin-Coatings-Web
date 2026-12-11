@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Chavarin Coatings Monogram">
+  <rect width="128" height="128" fill="#181C20" />
+  <text
+    x="20"
+    y="92"
+    fill="#FFFFFF"
+    font-family="Cormorant Garamond, Georgia, Times New Roman, serif"
+    font-size="94"
+    font-weight="600"
+  >C</text>
+  <line x1="74" y1="64" x2="112" y2="64" stroke="#C9AD79" stroke-width="2" />
+  <text
+    x="74"
+    y="52"
+    fill="#FFFFFF"
+    font-family="Cormorant Garamond, Georgia, serif"
+    font-size="14"
+    font-weight="600"
+    letter-spacing="1.5"
+  >HAVARIN</text>
+  <text
+    x="74"
+    y="86"
+    fill="#FFFFFF"
+    font-family="Cormorant Garamond, Georgia, serif"
+    font-size="14"
+    font-weight="600"
+    letter-spacing="1.5"
+  >OATINGS</text>
+</svg>
